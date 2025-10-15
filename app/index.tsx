@@ -13,6 +13,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import * as MediaLibrary from "expo-media-library";
 import { captureRef } from "react-native-view-shot";
 import domtoimage from "dom-to-image";
+import { Link } from "expo-router";
 
 const PlaceholderImage = require("./../assets/images/background-image.png");
 
@@ -122,6 +123,13 @@ export default function Index() {
             theme=""
             onPress={() => setShowAppOptions(true)}
           />
+          <Link href="/streaming" asChild>
+            <BtnView
+              label="Go Live"
+              theme="primary"
+              onPress={() => {}}
+            />
+          </Link>
         </View>
       )}
       <StatusBar style="light" />
